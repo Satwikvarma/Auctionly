@@ -17,7 +17,7 @@ The development of Auctionly involved thorough research into past online auction
 
 To get started with Auctionly, follow these steps:
 
-1. Clone the repository: `git clone https://github.com/your-username/auctionly.git`
+1. Clone the repository: `git clone https://github.com/VivekanandaReddy3/auctionly.git`
 2. Open the `index.html` file in your web browser.
 
 ## Contribution
